@@ -7,4 +7,6 @@ authors:
 version: 0.1.0
 date-released: 2026-11-16
 repository-code: "https://github.com/Youngkwon-Lee/korean-msk-stt-study"
+license: MIT
+license-url: "https://github.com/Youngkwon-Lee/korean-msk-stt-study/blob/main/LICENSE"
 type: software
