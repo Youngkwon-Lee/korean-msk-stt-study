@@ -68,7 +68,7 @@ Two more same-audio comparisons, both on the 36 pairs:
 
 ## Running the code
 
-Requires Python 3.12 on a POSIX system (`fcntl` is used for the existing GPU lock) and no third-party packages — the test suite, aggregation, and the sample-size planner are standard library only. The scripts print JSON, and private inputs/outputs must stay outside the repository (`.gitignore` covers `private-data/`, `private-runs/`, `data/`, `raw/`, `recordings/`, model weights, and media).
+Requires Python 3.12 (the version the tests were run on) on a POSIX system (`fcntl` is used for the existing GPU lock) and no third-party packages — the test suite, aggregation, and the sample-size planner are standard library only. The scripts print JSON, and private inputs/outputs must stay outside the repository (`.gitignore` covers `private-data/`, `private-runs/`, `data/`, `raw/`, `recordings/`, model weights, and media).
 
 ```bash
 python3 -B -m unittest discover -s tests -v      # 56 tests, synthetic fixtures only
